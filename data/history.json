@@ -1,61 +1,5 @@
 [
   {
-    "drift_pct": 4.9314,
-    "legs": {
-      "inf": {
-        "balance": 3.518819517,
-        "r2_reference_sol_price": 1.4659410863216995,
-        "r2_reference_source": "onchain-lst-nav",
-        "sol_equivalent": 5.149567,
-        "sol_price": 1.4634359157646144,
-        "symbol": "INF"
-      },
-      "jitosol": {
-        "balance": 15.661410365,
-        "r2_reference_sol_price": 1.3137124505152324,
-        "r2_reference_source": "onchain-lst-nav",
-        "sol_equivalent": 20.579454,
-        "sol_price": 1.3140230160261916,
-        "symbol": "JitoSOL"
-      }
-    },
-    "pilot_pubkey": "HFWs4p4n9vGDRRpnxtsTATsnvoaub5tu76VUaLeExyfH",
-    "price_source_note": "On-chain LST NAV OK for jitosol | On-chain LST NAV OK for inf | Jupiter OK for jitosol | Jupiter OK for inf",
-    "r2_reference_ok": true,
-    "r2_reference_source": "onchain-lst-nav",
-    "total_sol_equivalent": 26.232852,
-    "tripwire_status": "healthy",
-    "updated_at": "2026-11-27T19:20:56Z"
-  },
-  {
-    "drift_pct": 5.324,
-    "legs": {
-      "inf": {
-        "balance": 3.518819517,
-        "r2_reference_sol_price": 1.4659410903519783,
-        "r2_reference_source": "onchain-lst-nav",
-        "sol_equivalent": 5.174527,
-        "sol_price": 1.4705291709982087,
-        "symbol": "INF"
-      },
-      "jitosol": {
-        "balance": 15.661410365,
-        "r2_reference_sol_price": 1.313712450515234,
-        "r2_reference_source": "onchain-lst-nav",
-        "sol_equivalent": 20.652652,
-        "sol_price": 1.3186967899665751,
-        "symbol": "JitoSOL"
-      }
-    },
-    "pilot_pubkey": "HFWs4p4n9vGDRRpnxtsTATsnvoaub5tu76VUaLeExyfH",
-    "price_source_note": "On-chain LST NAV OK for jitosol | On-chain LST NAV OK for inf | Jupiter OK for jitosol | Jupiter OK for inf",
-    "r2_reference_ok": true,
-    "r2_reference_source": "onchain-lst-nav",
-    "total_sol_equivalent": 26.33101,
-    "tripwire_status": "healthy",
-    "updated_at": "2026-11-27T19:50:57Z"
-  },
-  {
     "drift_pct": 4.9125,
     "legs": {
       "inf": {
@@ -2518,5 +2462,61 @@
     "total_sol_equivalent": 26.276908,
     "tripwire_status": "healthy",
     "updated_at": "2026-11-29T14:57:44Z"
+  },
+  {
+    "drift_pct": 4.4827,
+    "legs": {
+      "inf": {
+        "balance": 3.518819517,
+        "r2_reference_sol_price": 1.466376021253534,
+        "r2_reference_source": "onchain-lst-nav",
+        "sol_equivalent": 5.062274,
+        "sol_price": 1.4386284942830303,
+        "symbol": "INF"
+      },
+      "jitosol": {
+        "balance": 15.661410365,
+        "r2_reference_sol_price": 1.3140802184871434,
+        "r2_reference_source": "onchain-lst-nav",
+        "sol_equivalent": 20.554574,
+        "sol_price": 1.312434395433422,
+        "symbol": "JitoSOL"
+      }
+    },
+    "pilot_pubkey": "HFWs4p4n9vGDRRpnxtsTATsnvoaub5tu76VUaLeExyfH",
+    "price_source_note": "On-chain LST NAV OK for jitosol | On-chain LST NAV OK for inf | Jupiter OK for jitosol | Jupiter OK for inf",
+    "r2_reference_ok": true,
+    "r2_reference_source": "onchain-lst-nav",
+    "total_sol_equivalent": 26.120679,
+    "tripwire_status": "alert",
+    "updated_at": "2026-11-29T15:27:48Z"
+  },
+  {
+    "drift_pct": 4.8829,
+    "legs": {
+      "inf": {
+        "balance": 3.518819517,
+        "r2_reference_sol_price": 1.46637603764362,
+        "r2_reference_source": "onchain-lst-nav",
+        "sol_equivalent": 5.1454,
+        "sol_price": 1.4622517864736992,
+        "symbol": "INF"
+      },
+      "jitosol": {
+        "balance": 15.661410365,
+        "r2_reference_sol_price": 1.3140802184871436,
+        "r2_reference_source": "onchain-lst-nav",
+        "sol_equivalent": 20.571487,
+        "sol_price": 1.3135143186552134,
+        "symbol": "JitoSOL"
+      }
+    },
+    "pilot_pubkey": "HFWs4p4n9vGDRRpnxtsTATsnvoaub5tu76VUaLeExyfH",
+    "price_source_note": "On-chain LST NAV OK for jitosol | On-chain LST NAV OK for inf | Jupiter OK for jitosol | Jupiter OK for inf",
+    "r2_reference_ok": true,
+    "r2_reference_source": "onchain-lst-nav",
+    "total_sol_equivalent": 26.220719,
+    "tripwire_status": "healthy",
+    "updated_at": "2026-11-29T15:57:51Z"
   }
 ]
