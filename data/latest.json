@@ -1,20 +1,20 @@
 {
-  "drift_pct": 4.6399,
+  "drift_pct": 5.1556,
   "legs": {
     "inf": {
       "balance": 3.518819517,
-      "r2_reference_sol_price": 1.4666264797406903,
+      "r2_reference_sol_price": 1.4666266805411097,
       "r2_reference_source": "onchain-lst-nav",
-      "sol_equivalent": 5.063992,
-      "sol_price": 1.4391166589486455,
+      "sol_equivalent": 5.167113,
+      "sol_price": 1.4684223347880088,
       "symbol": "INF"
     },
     "jitosol": {
       "balance": 15.661410365,
-      "r2_reference_sol_price": 1.3142660053167727,
+      "r2_reference_sol_price": 1.3142660053167747,
       "r2_reference_source": "onchain-lst-nav",
-      "sol_equivalent": 20.592156,
-      "sol_price": 1.3148340837152739,
+      "sol_equivalent": 20.617968,
+      "sol_price": 1.3164821775517062,
       "symbol": "JitoSOL"
     }
   },
@@ -23,13 +23,13 @@
   "price_source_note": "On-chain LST NAV OK for jitosol | On-chain LST NAV OK for inf | Jupiter OK for jitosol | Jupiter OK for inf",
   "r2_reference_ok": true,
   "r2_reference_source": "onchain-lst-nav",
-  "total_sol_equivalent": 26.15998,
-  "tripwire_status": "alert",
+  "total_sol_equivalent": 26.288912,
+  "tripwire_status": "healthy",
   "tripwires": {
     "R2": {
       "label": "LST Peg Deviation",
-      "note": "JitoSOL +0.043%, INF -1.876% vs onchain-lst-nav. R2 downside peg threshold: <0.985 for >6h. Upside premium/accrual is not a breach.",
-      "status": "alert"
+      "note": "JitoSOL +0.169%, INF +0.122% vs onchain-lst-nav. R2 downside peg threshold: <0.985 for >6h. Upside premium/accrual is not a breach.",
+      "status": "ok"
     },
     "R4": {
       "label": "Venue TVL Floor",
@@ -38,7 +38,7 @@
     },
     "R5": {
       "label": "Portfolio Drawdown",
-      "note": "Current drift +4.64% vs 25.0 SOL deposit. Alert <-5%, breached <-10%.",
+      "note": "Current drift +5.16% vs 25.0 SOL deposit. Alert <-5%, breached <-10%.",
       "status": "ok"
     },
     "R7": {
@@ -52,5 +52,5 @@
       "status": "ok"
     }
   },
-  "updated_at": "2026-12-01T00:01:05Z"
+  "updated_at": "2026-12-01T01:01:12Z"
 }
