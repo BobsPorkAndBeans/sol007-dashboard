@@ -1,43 +1,43 @@
 {
-  "annualized_apy": 5.443944242231973,
+  "annualized_apy": 5.0460643674941155,
   "baseline_sol": 25.0,
-  "days_elapsed": 216.48194444444445,
+  "days_elapsed": 216.52368055555556,
   "deployed_at": "2026-05-03T18:05:00Z",
   "legs": {
     "inf": {
       "amount_token": 3.518819517,
       "baseline_price_sol_per_token": 1.421,
-      "current_price_sol_per_token": 1.4718828755200575,
+      "current_price_sol_per_token": 1.4675762401210304,
       "label": "INF",
       "mint": "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm",
-      "yield_sol": 0.17904765546105963
+      "yield_sol": 0.16389338276636
     },
     "jitosol": {
       "amount_token": 15.661410365,
       "baseline_price_sol_per_token": 1.277,
-      "current_price_sol_per_token": 1.317108446150708,
+      "current_price_sol_per_token": 1.314318324626969,
       "label": "JitoSOL",
       "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
-      "yield_sol": 0.6281548342687455
+      "yield_sol": 0.5844575961172478
     }
   },
-  "snapshot_at": "2026-12-06T05:39:00Z",
+  "snapshot_at": "2026-12-06T06:39:06Z",
   "sources": {
     "inf": {
       "provider": "jupiter-price-v3",
-      "sol_usd": 58.61317902340485,
-      "token_usd": 86.27173448434104,
+      "sol_usd": 58.52056301144879,
+      "token_usd": 85.88338783410786,
       "url": "https://lite-api.jup.ag/price/v3?ids=5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm,So11111111111111111111111111111111111111112"
     },
     "jitosol": {
       "provider": "jupiter-price-v3",
-      "sol_usd": 58.615764188095135,
-      "token_usd": 77.20331808971831,
+      "sol_usd": 58.52056301144879,
+      "token_usd": 76.91464833343434,
       "url": "https://lite-api.jup.ag/price/v3?ids=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn,So11111111111111111111111111111111111111112"
     }
   },
-  "yield_pct_total": 3.22880995891922,
-  "yield_sol_inf": 0.17904765546105963,
-  "yield_sol_jitosol": 0.6281548342687455,
-  "yield_sol_total": 0.8072024897298051
+  "yield_pct_total": 2.993403915534431,
+  "yield_sol_inf": 0.16389338276636,
+  "yield_sol_jitosol": 0.5844575961172478,
+  "yield_sol_total": 0.7483509788836078
 }
