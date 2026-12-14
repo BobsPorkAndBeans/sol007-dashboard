@@ -1,20 +1,20 @@
 {
-  "drift_pct": 5.0772,
+  "drift_pct": 4.9452,
   "legs": {
     "inf": {
       "balance": 3.518819517,
-      "r2_reference_sol_price": 1.4697203133897232,
+      "r2_reference_sol_price": 1.4697203635695595,
       "r2_reference_source": "onchain-lst-nav",
-      "sol_equivalent": 5.162852,
-      "sol_price": 1.4672113630807986,
+      "sol_equivalent": 5.16148,
+      "sol_price": 1.466821452564286,
       "symbol": "INF"
     },
     "jitosol": {
       "balance": 15.661410365,
-      "r2_reference_sol_price": 1.3167273801442188,
+      "r2_reference_sol_price": 1.3167273801442196,
       "r2_reference_source": "onchain-lst-nav",
-      "sol_equivalent": 20.602625,
-      "sol_price": 1.3155025060265684,
+      "sol_equivalent": 20.570982,
+      "sol_price": 1.3134821121497289,
       "symbol": "JitoSOL"
     }
   },
@@ -23,12 +23,12 @@
   "price_source_note": "On-chain LST NAV OK for jitosol | On-chain LST NAV OK for inf | Jupiter OK for jitosol | Jupiter OK for inf",
   "r2_reference_ok": true,
   "r2_reference_source": "onchain-lst-nav",
-  "total_sol_equivalent": 26.269308,
+  "total_sol_equivalent": 26.236294,
   "tripwire_status": "healthy",
   "tripwires": {
     "R2": {
       "label": "LST Peg Deviation",
-      "note": "JitoSOL -0.093%, INF -0.171% vs onchain-lst-nav. R2 downside peg threshold: <0.985 for >6h. Upside premium/accrual is not a breach.",
+      "note": "JitoSOL -0.246%, INF -0.197% vs onchain-lst-nav. R2 downside peg threshold: <0.985 for >6h. Upside premium/accrual is not a breach.",
       "status": "ok"
     },
     "R4": {
@@ -38,7 +38,7 @@
     },
     "R5": {
       "label": "Portfolio Drawdown",
-      "note": "Current drift +5.08% vs 25.0 SOL deposit. Alert <-5%, breached <-10%.",
+      "note": "Current drift +4.95% vs 25.0 SOL deposit. Alert <-5%, breached <-10%.",
       "status": "ok"
     },
     "R7": {
@@ -52,5 +52,5 @@
       "status": "ok"
     }
   },
-  "updated_at": "2026-12-14T08:16:00Z"
+  "updated_at": "2026-12-14T09:16:09Z"
 }
